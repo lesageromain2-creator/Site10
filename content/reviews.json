@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Camille R.",
+    "role": "Visite d’exposition",
+    "text": "Une galerie lumineuse, des œuvres très bien accrochées et un accueil simple, passionné. J’ai découvert un artiste que je vais suivre.",
+    "rating": 5,
+    "date": "2026-03-18"
+  },
+  {
+    "name": "Thomas M.",
+    "role": "Tirage & encadrement",
+    "text": "Très bon conseil pour choisir un tirage et un encadrement discret. Le rendu chez moi est superbe, sans “sur-vendre”.",
+    "rating": 5,
+    "date": "2026-03-05"
+  },
+  {
+    "name": "Nadia B.",
+    "role": "Découverte",
+    "text": "La sélection est exigeante, mais accessible. J’ai aimé la façon dont on m’a raconté les œuvres, sans jargon.",
+    "rating": 5,
+    "date": "2026-02-22"
+  },
+  {
+    "name": "Julien S.",
+    "role": "Vernissage",
+    "text": "Vernissage très bien organisé, ambiance conviviale, et une médiation vraiment claire. On repart avec des références et des envies.",
+    "rating": 5,
+    "date": "2026-02-08"
+  },
+  {
+    "name": "Élise P.",
+    "role": "Première acquisition",
+    "text": "J’ai acheté ma première œuvre ici. On m’a accompagnée du choix jusqu’à l’accrochage, avec beaucoup de tact.",
+    "rating": 5,
+    "date": "2026-01-26"
+  }
+]
+

@@ -1,0 +1,16 @@
+{
+  "name": "Galerie Saint-Georges",
+  "address": "6 Place Saint-Jean, 69005 Lyon",
+  "lat": 45.7614,
+  "lng": 4.8264,
+  "phone": "04 72 00 19 10",
+  "email": "contact@galerie-saint-georges.fr",
+  "instagram": "https://instagram.com/galeriesaintgeorges",
+  "hours": {
+    "mar_sam": { "label": "Mer–Sam", "hours": "11h–19h" },
+    "dim": { "label": "Dimanche", "hours": "Fermé" },
+    "lun": { "label": "Lun–Mar", "hours": "Fermé" }
+  },
+  "transport": "Vieux Lyon · Métro D — Vieux Lyon · Funiculaire Saint-Jean · Station Vélo’v à proximité"
+}
+

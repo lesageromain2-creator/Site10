@@ -1,0 +1,15 @@
+---
+SITE: 10
+SECTEUR: Art / Galerie
+NOM: Galerie Saint-Georges
+SLUG: galerie-art-lyon
+DATE: 2026-03-30
+REFONTE: Identité alignée brand.json (white cube, Vieux Lyon). Plus de mix librairie.
+PAGES: [accueil, galerie, catalogue, evenements, services, club-lecture→Cercle des amis, a-propos, contact]
+COMPOSANTS: [ArtHeroSection, MotionStagger, BlurFadeWrapper, BrandLogosCarousel, TestimonialsCarousel, MapSection, Navbar, Footer]
+ANIMATIONS: [Framer Motion hero parallax scroll, stagger grille, hover images]
+IMAGES: Unsplash via next/image remotePatterns (images-map.json URLs)
+PALETTE: [#0E0F12, #F7F7F7, #D13B2F]
+TYPO: [Libre Baskerville, Source Serif 4]
+STATUS: LIVRÉ PREMIUM ✅
+---

@@ -1,0 +1,44 @@
+{
+  "art": [
+    {
+      "src": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Peinture abstraite, couleurs vives"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Accrochage minimaliste, cadres alignés"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Visiteur face à une grande toile contemporaine"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1577083288073-40892c0860a4?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Espace d’exposition, lumière zénithale"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Sculpture et œuvres murales en dialogue"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Atelier, encadrement et matériaux"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Paysage, référence couleur et matière"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Salle blanche, œuvres accrochées, perspective galerie"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Détail de présentation d’œuvres"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Série colorée, accrochage contemporain"
+    }
+  ]
+}

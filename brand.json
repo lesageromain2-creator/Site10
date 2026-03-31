@@ -1,0 +1,27 @@
+{
+  "name": "Galerie Saint-Georges",
+  "slug": "galerie-art-lyon",
+  "sector": "art",
+  "template": "template-galerie",
+  "style": "style-01-white-cube",
+  "layout": "hero-fullscreen",
+  "tone": "minimal-contemporain",
+  "ville": "Lyon",
+  "primaryColor": "#0E0F12",
+  "secondaryColor": "#F7F7F7",
+  "accentColor": "#D13B2F",
+  "backgroundColor": "#F7F7F7",
+  "textColor": "#111111",
+  "fontHeading": "Libre Baskerville",
+  "fontBody": "Source Serif 4",
+  "contact": {
+    "email": "contact@galerie-saint-georges.fr",
+    "phone": "04 72 00 19 10",
+    "address": "6 Place Saint-Jean, 69005 Lyon",
+    "hours": "Mer-Sam 11h-19h"
+  },
+  "social": {
+    "instagram": "https://instagram.com/galeriesaintgeorges"
+  }
+}
+

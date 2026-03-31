@@ -1,0 +1,9 @@
+[
+  { "name": "Atelier Gravure", "tagline": "Estampes & tirages", "color": "#0E0F12", "initials": "AG" },
+  { "name": "Studio Lumière", "tagline": "Photographie", "color": "#111111", "initials": "SL" },
+  { "name": "Mur Blanc", "tagline": "Accrochage", "color": "#6B7280", "initials": "MB" },
+  { "name": "Pigment Rouge", "tagline": "Couleur", "color": "#D13B2F", "initials": "PR" },
+  { "name": "Cadre & Ligne", "tagline": "Encadrement", "color": "#1F2937", "initials": "CL" },
+  { "name": "Édition Contemporaine", "tagline": "Éditions limitées", "color": "#374151", "initials": "EC" }
+]
+
